@@ -1,0 +1,10 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Temporary and local OS files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak

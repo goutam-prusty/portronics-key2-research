@@ -1,0 +1,84 @@
+{
+  "devices": [
+    {
+      "Name": "USB Input Device",
+      "DeviceID": "USB\\VID_25A7&PID_FA67&MI_00\\7&20806733&0&0000",
+      "Manufacturer": "(Standard system devices)",
+      "PNPClass": "HIDClass",
+      "Service": "HidUsb",
+      "Status": "OK"
+    },
+    {
+      "Name": "HID-compliant vendor-defined device",
+      "DeviceID": "HID\\VID_25A7&PID_FA67&MI_01&COL06\\8&80EEDC6&0&0005",
+      "Manufacturer": "(Standard system devices)",
+      "PNPClass": "HIDClass",
+      "Service": null,
+      "Status": "OK"
+    },
+    {
+      "Name": "HID-compliant vendor-defined device",
+      "DeviceID": "HID\\VID_25A7&PID_FA67&MI_01&COL05\\8&80EEDC6&0&0004",
+      "Manufacturer": "(Standard system devices)",
+      "PNPClass": "HIDClass",
+      "Service": null,
+      "Status": "OK"
+    },
+    {
+      "Name": "HID Keyboard Device",
+      "DeviceID": "HID\\VID_25A7&PID_FA67&MI_00\\8&21497663&0&0000",
+      "Manufacturer": "(Standard keyboards)",
+      "PNPClass": "Keyboard",
+      "Service": "kbdhid",
+      "Status": "OK"
+    },
+    {
+      "Name": "HID-compliant system controller",
+      "DeviceID": "HID\\VID_25A7&PID_FA67&MI_01&COL04\\8&80EEDC6&0&0003",
+      "Manufacturer": "(Standard system devices)",
+      "PNPClass": "HIDClass",
+      "Service": null,
+      "Status": "OK"
+    },
+    {
+      "Name": "USB Input Device",
+      "DeviceID": "USB\\VID_25A7&PID_FA67&MI_01\\7&20806733&0&0001",
+      "Manufacturer": "(Standard system devices)",
+      "PNPClass": "HIDClass",
+      "Service": "HidUsb",
+      "Status": "OK"
+    },
+    {
+      "Name": "HID-compliant consumer control device",
+      "DeviceID": "HID\\VID_25A7&PID_FA67&MI_01&COL03\\8&80EEDC6&0&0002",
+      "Manufacturer": "Microsoft",
+      "PNPClass": "HIDClass",
+      "Service": null,
+      "Status": "OK"
+    },
+    {
+      "Name": "HID-compliant vendor-defined device",
+      "DeviceID": "HID\\VID_25A7&PID_FA67&MI_01&COL02\\8&80EEDC6&0&0001",
+      "Manufacturer": "(Standard system devices)",
+      "PNPClass": "HIDClass",
+      "Service": null,
+      "Status": "OK"
+    },
+    {
+      "Name": "HID-compliant mouse",
+      "DeviceID": "HID\\VID_25A7&PID_FA67&MI_01&COL01\\8&80EEDC6&0&0000",
+      "Manufacturer": "Microsoft",
+      "PNPClass": "Mouse",
+      "Service": "mouhid",
+      "Status": "OK"
+    },
+    {
+      "Name": "USB Composite Device",
+      "DeviceID": "USB\\VID_25A7&PID_FA67\\6&2B4A71&0&1",
+      "Manufacturer": "(Standard USB Host Controller)",
+      "PNPClass": "USB",
+      "Service": "usbccgp",
+      "Status": "OK"
+    }
+  ]
+}

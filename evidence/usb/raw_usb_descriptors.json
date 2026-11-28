@@ -1,0 +1,23 @@
+{
+  "HubPath": "\\\\?\\usb#root_hub30#5&18724bd2&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8}",
+  "Port": 1,
+  "DeviceDescriptor": {
+    "bLength": 18,
+    "bDescriptorType": 1,
+    "bcdUSB": "0x0110",
+    "bDeviceClass": 0,
+    "bDeviceSubClass": 0,
+    "bDeviceProtocol": 0,
+    "bMaxPacketSize0": 64,
+    "idVendor": "0x25a7",
+    "idProduct": "0xfa67",
+    "bcdDevice": "0x0710",
+    "iManufacturer": 1,
+    "iProduct": 2,
+    "iSerialNumber": 0,
+    "bNumConfigurations": 1
+  },
+  "Speed": 1,
+  "NumberOfOpenPipes": 2,
+  "RawConfigDescriptorHex": "09023b00020100a0320904000001030101000921100100012239000705810308000a09040100010301020009211001000122d70007058203080002"
+}

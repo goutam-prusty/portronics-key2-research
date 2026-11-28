@@ -1,0 +1,426 @@
+[
+  {
+    "DevicePath": "\\\\?\\hid#vid_25a7&pid_fa67&mi_00#8&21497663&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}\\kbd",
+    "VendorID": "0x25a7",
+    "ProductID": "0xfa67",
+    "VersionNumber": "0x0710",
+    "ManufacturerString": "CX",
+    "ProductString": "2.4G Receiver",
+    "SerialNumberString": "",
+    "Caps": {
+      "Usage": "0x0006",
+      "UsagePage": "0x0001",
+      "InputReportByteLength": 9,
+      "OutputReportByteLength": 2,
+      "FeatureReportByteLength": 0,
+      "NumberLinkCollectionNodes": 1,
+      "NumberInputButtonCaps": 2,
+      "NumberInputValueCaps": 0,
+      "NumberOutputButtonCaps": 1,
+      "NumberOutputValueCaps": 0,
+      "NumberFeatureButtonCaps": 0,
+      "NumberFeatureValueCaps": 0
+    },
+    "InputButtonCaps": [
+      {
+        "UsagePage": "0x0007",
+        "ReportID": 0,
+        "BitField": "0x0002",
+        "LinkCollection": 0,
+        "IsRange": true,
+        "IsAbsolute": true,
+        "Range": {
+          "UsageMin": "0x00e0",
+          "UsageMax": "0x00e7",
+          "DataIndexMin": 0,
+          "DataIndexMax": 7
+        }
+      },
+      {
+        "UsagePage": "0x0007",
+        "ReportID": 0,
+        "BitField": "0x0000",
+        "LinkCollection": 0,
+        "IsRange": true,
+        "IsAbsolute": true,
+        "Range": {
+          "UsageMin": "0x0000",
+          "UsageMax": "0x00ff",
+          "DataIndexMin": 8,
+          "DataIndexMax": 263
+        }
+      }
+    ],
+    "InputValueCaps": [],
+    "OutputButtonCaps": [
+      {
+        "UsagePage": "0x0008",
+        "ReportID": 0,
+        "BitField": "0x0002",
+        "LinkCollection": 0,
+        "IsRange": true,
+        "IsAbsolute": true,
+        "Range": {
+          "UsageMin": "0x0001",
+          "UsageMax": "0x0003",
+          "DataIndexMin": 0,
+          "DataIndexMax": 2
+        }
+      }
+    ],
+    "OutputValueCaps": [],
+    "FeatureButtonCaps": [],
+    "FeatureValueCaps": [],
+    "FeatureReports": {}
+  },
+  {
+    "DevicePath": "\\\\?\\hid#vid_25a7&pid_fa67&mi_01&col05#8&80eedc6&0&0004#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+    "VendorID": "0x25a7",
+    "ProductID": "0xfa67",
+    "VersionNumber": "0x0710",
+    "ManufacturerString": "CX",
+    "ProductString": "2.4G Receiver",
+    "SerialNumberString": "",
+    "Caps": {
+      "Usage": "0x0088",
+      "UsagePage": "0xffbc",
+      "InputReportByteLength": 2,
+      "OutputReportByteLength": 0,
+      "FeatureReportByteLength": 0,
+      "NumberLinkCollectionNodes": 1,
+      "NumberInputButtonCaps": 1,
+      "NumberInputValueCaps": 0,
+      "NumberOutputButtonCaps": 0,
+      "NumberOutputValueCaps": 0,
+      "NumberFeatureButtonCaps": 0,
+      "NumberFeatureValueCaps": 0
+    },
+    "InputButtonCaps": [
+      {
+        "UsagePage": "0xffbc",
+        "ReportID": 4,
+        "BitField": "0x0000",
+        "LinkCollection": 0,
+        "IsRange": true,
+        "IsAbsolute": true,
+        "Range": {
+          "UsageMin": "0x0000",
+          "UsageMax": "0x00ff",
+          "DataIndexMin": 0,
+          "DataIndexMax": 255
+        }
+      }
+    ],
+    "InputValueCaps": [],
+    "OutputButtonCaps": [],
+    "OutputValueCaps": [],
+    "FeatureButtonCaps": [],
+    "FeatureValueCaps": [],
+    "FeatureReports": {}
+  },
+  {
+    "DevicePath": "\\\\?\\hid#vid_25a7&pid_fa67&mi_01&col06#8&80eedc6&0&0005#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+    "VendorID": "0x25a7",
+    "ProductID": "0xfa67",
+    "VersionNumber": "0x0710",
+    "ManufacturerString": "CX",
+    "ProductString": "2.4G Receiver",
+    "SerialNumberString": "",
+    "Caps": {
+      "Usage": "0x0002",
+      "UsagePage": "0xff02",
+      "InputReportByteLength": 0,
+      "OutputReportByteLength": 0,
+      "FeatureReportByteLength": 8,
+      "NumberLinkCollectionNodes": 1,
+      "NumberInputButtonCaps": 0,
+      "NumberInputValueCaps": 0,
+      "NumberOutputButtonCaps": 0,
+      "NumberOutputValueCaps": 0,
+      "NumberFeatureButtonCaps": 0,
+      "NumberFeatureValueCaps": 1
+    },
+    "InputButtonCaps": [],
+    "InputValueCaps": [],
+    "OutputButtonCaps": [],
+    "OutputValueCaps": [],
+    "FeatureButtonCaps": [],
+    "FeatureValueCaps": [
+      {
+        "UsagePage": "0xff02",
+        "ReportID": 6,
+        "BitSize": 8,
+        "ReportCount": 7,
+        "BitField": "0x0002",
+        "LinkCollection": 0,
+        "LogicalMin": 0,
+        "LogicalMax": 255,
+        "IsRange": false,
+        "HasNull": false,
+        "NotRange": {
+          "Usage": "0x0002",
+          "DataIndex": 0
+        }
+      }
+    ],
+    "FeatureReports": {
+      "ReportID_0x06": [
+        6,
+        0,
+        0,
+        100,
+        100,
+        100,
+        237,
+        254
+      ]
+    }
+  },
+  {
+    "DevicePath": "\\\\?\\hid#vid_25a7&pid_fa67&mi_01&col01#8&80eedc6&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+    "VendorID": "0x25a7",
+    "ProductID": "0xfa67",
+    "VersionNumber": "0x0710",
+    "ManufacturerString": "CX",
+    "ProductString": "2.4G Receiver",
+    "SerialNumberString": "",
+    "Caps": {
+      "Usage": "0x0002",
+      "UsagePage": "0x0001",
+      "InputReportByteLength": 8,
+      "OutputReportByteLength": 0,
+      "FeatureReportByteLength": 0,
+      "NumberLinkCollectionNodes": 4,
+      "NumberInputButtonCaps": 1,
+      "NumberInputValueCaps": 4,
+      "NumberOutputButtonCaps": 0,
+      "NumberOutputValueCaps": 0,
+      "NumberFeatureButtonCaps": 0,
+      "NumberFeatureValueCaps": 0
+    },
+    "InputButtonCaps": [
+      {
+        "UsagePage": "0x0009",
+        "ReportID": 1,
+        "BitField": "0x0002",
+        "LinkCollection": 1,
+        "IsRange": true,
+        "IsAbsolute": true,
+        "Range": {
+          "UsageMin": "0x0001",
+          "UsageMax": "0x0005",
+          "DataIndexMin": 0,
+          "DataIndexMax": 4
+        }
+      }
+    ],
+    "InputValueCaps": [
+      {
+        "UsagePage": "0x0001",
+        "ReportID": 1,
+        "BitSize": 16,
+        "ReportCount": 1,
+        "BitField": "0x0006",
+        "LinkCollection": 1,
+        "LogicalMin": -32768,
+        "LogicalMax": 32767,
+        "IsRange": false,
+        "HasNull": false,
+        "NotRange": {
+          "Usage": "0x0031",
+          "DataIndex": 5
+        }
+      },
+      {
+        "UsagePage": "0x0001",
+        "ReportID": 1,
+        "BitSize": 16,
+        "ReportCount": 1,
+        "BitField": "0x0006",
+        "LinkCollection": 1,
+        "LogicalMin": -32768,
+        "LogicalMax": 32767,
+        "IsRange": false,
+        "HasNull": false,
+        "NotRange": {
+          "Usage": "0x0030",
+          "DataIndex": 6
+        }
+      },
+      {
+        "UsagePage": "0x0001",
+        "ReportID": 1,
+        "BitSize": 8,
+        "ReportCount": 1,
+        "BitField": "0x0006",
+        "LinkCollection": 2,
+        "LogicalMin": -127,
+        "LogicalMax": 127,
+        "IsRange": false,
+        "HasNull": false,
+        "NotRange": {
+          "Usage": "0x0038",
+          "DataIndex": 7
+        }
+      },
+      {
+        "UsagePage": "0x000c",
+        "ReportID": 1,
+        "BitSize": 8,
+        "ReportCount": 1,
+        "BitField": "0x0006",
+        "LinkCollection": 3,
+        "LogicalMin": -127,
+        "LogicalMax": 127,
+        "IsRange": false,
+        "HasNull": false,
+        "NotRange": {
+          "Usage": "0x0238",
+          "DataIndex": 8
+        }
+      }
+    ],
+    "OutputButtonCaps": [],
+    "OutputValueCaps": [],
+    "FeatureButtonCaps": [],
+    "FeatureValueCaps": [],
+    "FeatureReports": {}
+  },
+  {
+    "DevicePath": "\\\\?\\hid#vid_25a7&pid_fa67&mi_01&col02#8&80eedc6&0&0001#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+    "VendorID": "0x25a7",
+    "ProductID": "0xfa67",
+    "VersionNumber": "0x0710",
+    "ManufacturerString": "CX",
+    "ProductString": "2.4G Receiver",
+    "SerialNumberString": "",
+    "Caps": {
+      "Usage": "0x0000",
+      "UsagePage": "0xff01",
+      "InputReportByteLength": 8,
+      "OutputReportByteLength": 0,
+      "FeatureReportByteLength": 0,
+      "NumberLinkCollectionNodes": 1,
+      "NumberInputButtonCaps": 0,
+      "NumberInputValueCaps": 1,
+      "NumberOutputButtonCaps": 0,
+      "NumberOutputValueCaps": 0,
+      "NumberFeatureButtonCaps": 0,
+      "NumberFeatureValueCaps": 0
+    },
+    "InputButtonCaps": [],
+    "InputValueCaps": [
+      {
+        "UsagePage": "0xff01",
+        "ReportID": 2,
+        "BitSize": 8,
+        "ReportCount": 7,
+        "BitField": "0x0002",
+        "LinkCollection": 0,
+        "LogicalMin": 0,
+        "LogicalMax": 255,
+        "IsRange": false,
+        "HasNull": false,
+        "NotRange": {
+          "Usage": "0x0000",
+          "DataIndex": 0
+        }
+      }
+    ],
+    "OutputButtonCaps": [],
+    "OutputValueCaps": [],
+    "FeatureButtonCaps": [],
+    "FeatureValueCaps": [],
+    "FeatureReports": {}
+  },
+  {
+    "DevicePath": "\\\\?\\hid#vid_25a7&pid_fa67&mi_01&col03#8&80eedc6&0&0002#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+    "VendorID": "0x25a7",
+    "ProductID": "0xfa67",
+    "VersionNumber": "0x0710",
+    "ManufacturerString": "CX",
+    "ProductString": "2.4G Receiver",
+    "SerialNumberString": "",
+    "Caps": {
+      "Usage": "0x0001",
+      "UsagePage": "0x000c",
+      "InputReportByteLength": 3,
+      "OutputReportByteLength": 0,
+      "FeatureReportByteLength": 0,
+      "NumberLinkCollectionNodes": 1,
+      "NumberInputButtonCaps": 1,
+      "NumberInputValueCaps": 0,
+      "NumberOutputButtonCaps": 0,
+      "NumberOutputValueCaps": 0,
+      "NumberFeatureButtonCaps": 0,
+      "NumberFeatureValueCaps": 0
+    },
+    "InputButtonCaps": [
+      {
+        "UsagePage": "0x000c",
+        "ReportID": 5,
+        "BitField": "0x0000",
+        "LinkCollection": 0,
+        "IsRange": true,
+        "IsAbsolute": true,
+        "Range": {
+          "UsageMin": "0x0000",
+          "UsageMax": "0x023c",
+          "DataIndexMin": 0,
+          "DataIndexMax": 572
+        }
+      }
+    ],
+    "InputValueCaps": [],
+    "OutputButtonCaps": [],
+    "OutputValueCaps": [],
+    "FeatureButtonCaps": [],
+    "FeatureValueCaps": [],
+    "FeatureReports": {}
+  },
+  {
+    "DevicePath": "\\\\?\\hid#vid_25a7&pid_fa67&mi_01&col04#8&80eedc6&0&0003#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+    "VendorID": "0x25a7",
+    "ProductID": "0xfa67",
+    "VersionNumber": "0x0710",
+    "ManufacturerString": "CX",
+    "ProductString": "2.4G Receiver",
+    "SerialNumberString": "",
+    "Caps": {
+      "Usage": "0x0080",
+      "UsagePage": "0x0001",
+      "InputReportByteLength": 2,
+      "OutputReportByteLength": 0,
+      "FeatureReportByteLength": 0,
+      "NumberLinkCollectionNodes": 1,
+      "NumberInputButtonCaps": 1,
+      "NumberInputValueCaps": 0,
+      "NumberOutputButtonCaps": 0,
+      "NumberOutputValueCaps": 0,
+      "NumberFeatureButtonCaps": 0,
+      "NumberFeatureValueCaps": 0
+    },
+    "InputButtonCaps": [
+      {
+        "UsagePage": "0x0001",
+        "ReportID": 3,
+        "BitField": "0x0002",
+        "LinkCollection": 0,
+        "IsRange": true,
+        "IsAbsolute": true,
+        "Range": {
+          "UsageMin": "0x0081",
+          "UsageMax": "0x0083",
+          "DataIndexMin": 0,
+          "DataIndexMax": 2
+        }
+      }
+    ],
+    "InputValueCaps": [],
+    "OutputButtonCaps": [],
+    "OutputValueCaps": [],
+    "FeatureButtonCaps": [],
+    "FeatureValueCaps": [],
+    "FeatureReports": {}
+  }
+]
